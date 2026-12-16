@@ -635,9 +635,9 @@ function seedAwal(){
   const t = nowISO();
   // Seed contoh sesuai fitur.md 2.5 (hanya demo awal, bisa diedit/dihapus user)
   store.accounts = [
-    { id: uid(), name: 'Dompet', type: 'CASH',    balance: 500000, icon: '💵', color: '#0F766E', isArchived: false, createdAt: t },
-    { id: uid(), name: 'BCA',    type: 'BANK',    balance: 5000000, icon: '🏦', color: '#2563EB', isArchived: false, createdAt: t },
-    { id: uid(), name: 'DANA',   type: 'EWALLET', balance: 300000, icon: '📱', color: '#2563EB', isArchived: false, createdAt: t },
+    { id: uid(), name: 'Dompet', type: 'CASH',    balance: 0, icon: '💵', color: '#0F766E', isArchived: false, createdAt: t },
+    { id: uid(), name: 'BCA',    type: 'BANK',    balance: 0, icon: '🏦', color: '#2563EB', isArchived: false, createdAt: t },
+    { id: uid(), name: 'DANA',   type: 'EWALLET', balance: 0, icon: '📱', color: '#2563EB', isArchived: false, createdAt: t },
   ];
   store.transactions = [];
   store.budgets = [];
