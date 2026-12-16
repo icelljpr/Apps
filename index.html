@@ -51,7 +51,7 @@ body{
 /* ---------- Form ---------- */
 .field{margin-bottom:14px}
 .field label{display:block;font-size:12px;font-weight:600;color:var(--teks-redup);margin-bottom:6px}
-.input,.select{width:100%;border:1.5px solid var(--garis);border-radius:12px;background:#fff;color:var(--teks);
+.input,.select{width:100%;border:1.5px solid var(--garis);border-radius:12px;background:var(--card);color:var(--teks);
   font-family:inherit;font-size:15px;padding:12px 14px;min-height:46px;outline:none;appearance:none}
 .select{background-image:url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2364748B' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
   background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
@@ -62,14 +62,14 @@ body{
 .row-2{display:flex;gap:10px}.row-2>.field{flex:1;min-width:0}
 /* ---------- Chip ---------- */
 .chip-row{display:flex;gap:8px;flex-wrap:wrap}
-.chip{border:1.5px solid var(--garis);background:#fff;color:var(--teks-redup);border-radius:999px;
+.chip{border:1.5px solid var(--garis);background:var(--card);color:var(--teks-redup);border-radius:999px;
   padding:8px 14px;font-size:13px;font-weight:600;font-family:inherit;cursor:pointer;min-height:38px}
 .chip.sel-tx-in{background:var(--pemasukan);border-color:var(--pemasukan);color:#fff}
 .chip.sel-tx-out{background:var(--pengeluaran);border-color:var(--pengeluaran);color:#fff}
 .chip.sel-tx-tr{background:var(--transfer);border-color:var(--transfer);color:#fff}
 .chip.sel-kat{background:var(--utama);border-color:var(--utama);color:#fff}
 /* ---------- Bottom Nav ---------- */
-.bottomnav{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--garis);
+.bottomnav{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card);border-top:1px solid var(--garis);
   padding-bottom:env(safe-area-inset-bottom,0px)}
 .nav-inner{max-width:480px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 76px 1fr;height:64px}
 .nav-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:none;border:none;
@@ -83,7 +83,7 @@ body{
 /* ---------- Bottom Sheet / Modal ---------- */
 .overlay{position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:60;display:none;align-items:flex-end;justify-content:center}
 .overlay.open{display:flex}
-.sheet{background:#fff;width:100%;max-width:480px;border-radius:20px 20px 0 0;padding:18px 20px calc(20px + env(safe-area-inset-bottom,0px));
+.sheet{background:var(--card);width:100%;max-width:480px;border-radius:20px 20px 0 0;padding:18px 20px calc(20px + env(safe-area-inset-bottom,0px));
   max-height:88dvh;overflow-y:auto;animation:naik .22s ease-out}
 @keyframes naik{from{transform:translateY(40px);opacity:.5}to{transform:translateY(0);opacity:1}}
 .sheet-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
@@ -159,7 +159,7 @@ body{
 .sheet-actions{display:flex;gap:10px;margin-top:6px}
 .sheet-actions .btn{flex:1}
 /* ---------- Dark Mode (Fase 3) ---------- */
-body.dark{ --latar:#0B1220; --card:#111A2C; --teks:#E2E8F0; --teks-redup:#94A3B8; --garis:#1E2A40;
+body.dark{ color-scheme:dark; --latar:#0B1220; --card:#111A2C; --teks:#E2E8F0; --teks-redup:#94A3B8; --garis:#1E2A40;
   --utama-muda:#134E4A; --pemasukan-muda:#14311F; --pengeluaran-muda:#3B1414; --transfer-muda:#14274A; --kuning-muda:#3B2A0F; }
 body.dark .input, body.dark .select{ background:var(--card); color:var(--teks); border-color:var(--garis) }
 body.dark .chip{ background:var(--card); color:var(--teks-redup); border-color:var(--garis) }
